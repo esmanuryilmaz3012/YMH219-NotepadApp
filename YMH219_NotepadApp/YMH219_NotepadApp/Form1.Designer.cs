@@ -28,12 +28,101 @@
         /// </summary>
         private void InitializeComponent()
         {
-            components = new System.ComponentModel.Container();
+            btnEkle = new Button();
+            txtBaslik = new TextBox();
+            txtIcerik = new RichTextBox();
+            lstNotlar = new ListBox();
+            btnGuncelle = new Button();
+            btnSil = new Button();
+            btnTxtAktar = new Button();
+            SuspendLayout();
+            // 
+            // btnEkle
+            // 
+            btnEkle.Location = new Point(485, 117);
+            btnEkle.Name = "btnEkle";
+            btnEkle.Size = new Size(75, 23);
+            btnEkle.TabIndex = 0;
+            btnEkle.Text = "Ekle";
+            btnEkle.UseVisualStyleBackColor = true;
+            // 
+            // txtBaslik
+            // 
+            txtBaslik.Location = new Point(400, 353);
+            txtBaslik.Name = "txtBaslik";
+            txtBaslik.Size = new Size(100, 23);
+            txtBaslik.TabIndex = 1;
+            // 
+            // txtIcerik
+            // 
+            txtIcerik.Location = new Point(301, 180);
+            txtIcerik.Name = "txtIcerik";
+            txtIcerik.Size = new Size(100, 96);
+            txtIcerik.TabIndex = 2;
+            txtIcerik.Text = "";
+            // 
+            // lstNotlar
+            // 
+            lstNotlar.FormattingEnabled = true;
+            lstNotlar.Location = new Point(493, 229);
+            lstNotlar.Name = "lstNotlar";
+            lstNotlar.Size = new Size(120, 94);
+            lstNotlar.TabIndex = 3;
+            // 
+            // btnGuncelle
+            // 
+            btnGuncelle.Location = new Point(421, 136);
+            btnGuncelle.Name = "btnGuncelle";
+            btnGuncelle.Size = new Size(75, 23);
+            btnGuncelle.TabIndex = 4;
+            btnGuncelle.Text = "Güncelle";
+            btnGuncelle.UseVisualStyleBackColor = true;
+            // 
+            // btnSil
+            // 
+            btnSil.Location = new Point(306, 62);
+            btnSil.Name = "btnSil";
+            btnSil.Size = new Size(75, 23);
+            btnSil.TabIndex = 5;
+            btnSil.Text = "Sil";
+            btnSil.UseVisualStyleBackColor = true;
+            btnSil.Click += btnSil_Click;
+            // 
+            // btnTxtAktar
+            // 
+            btnTxtAktar.Location = new Point(317, 104);
+            btnTxtAktar.Name = "btnTxtAktar";
+            btnTxtAktar.Size = new Size(93, 23);
+            btnTxtAktar.TabIndex = 6;
+            btnTxtAktar.Text = "Metin Aktar";
+            btnTxtAktar.UseVisualStyleBackColor = true;
+            // 
+            // NotepadApp
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(btnTxtAktar);
+            Controls.Add(btnSil);
+            Controls.Add(btnGuncelle);
+            Controls.Add(lstNotlar);
+            Controls.Add(txtIcerik);
+            Controls.Add(txtBaslik);
+            Controls.Add(btnEkle);
+            Name = "NotepadApp";
             Text = "Form1";
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
+
+        private Button btnEkle;
+        private TextBox txtBaslik;
+        private RichTextBox txtIcerik;
+        private ListBox lstNotlar;
+        private Button btnGuncelle;
+        private Button btnSil;
+        private Button btnTxtAktar;
     }
 }
