@@ -69,6 +69,7 @@
             lstNotlar.Name = "lstNotlar";
             lstNotlar.Size = new Size(120, 394);
             lstNotlar.TabIndex = 3;
+            lstNotlar.SelectedIndexChanged += lstNotlar_SelectedIndexChanged;
             // 
             // btnGuncelle
             // 
